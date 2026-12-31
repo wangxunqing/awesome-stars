@@ -173,6 +173,7 @@
 - [ui](#ui)
 - [vibe-coding](#vibe-coding)
 - [video](#video)
+- [video-generation](#video-generation)
 - [visualization](#visualization)
 - [vue](#vue)
 - [web](#web)
@@ -1152,7 +1153,7 @@
 - [PingPlusPlus/pingpp-python](https://github.com/PingPlusPlus/pingpp-python) - 
 - [d4rkstar/kong-konga-keycloak](https://github.com/d4rkstar/kong-konga-keycloak) - short tutorial to install kong, keycloak and konga in docker and test API authentication
 - [keel/aes-cross](https://github.com/keel/aes-cross) - A real cross platform AES encryption-decryption solution. Support Java,C,nodeJs,Android,IOS...
-- [guchengwuyue/yshop-oa-crm](https://github.com/guchengwuyue/yshop-oa-crm) - YSHOP意象AI-CRM，打通企业微信，多租户+SCRM一体，帮销售全流程管好客户，AI驱动精细化客户管理，从线索到成交全链路覆盖，直接拉动销售业绩。搭配意象AI-OA，审批、人事、财务、项目全模块打通，业务办公一站搞定，专为销售团队量身打造，告别零散台账，让客户服务每个环节都可控可追溯
+- [guchengwuyue/yshop-crm](https://github.com/guchengwuyue/yshop-crm) - YSHOP意象AI-CRM，Spring Boot 3 + LangChain4j + Vue3 前后端分离，打通企业微信 SCRM 一体，AI 智能助手 + MCP 可接入，帮销售全流程管好客户，从线索到成交、续费与库存全链路覆盖，直接拉动销售业绩。
 - [BB-fat/InvoiceSpider](https://github.com/BB-fat/InvoiceSpider) - 国家税务总局增值税发票查验平台｜自动化发票查验
 - [shengxinjing/programmer-job-blacklist](https://github.com/shengxinjing/programmer-job-blacklist) - :see_no_evil:程序员找工作黑名单，换工作和当技术合伙人需谨慎啊 更新有赞
 - [KevinsBobo/cheat-sheet](https://github.com/KevinsBobo/cheat-sheet) - 速查表包括了 Vim, Git, Shell, Gcc, Gdb 常用命令及快捷键
@@ -1533,6 +1534,10 @@
 ## video 
 
 - [mahmoud/awesome-python-applications](https://github.com/mahmoud/awesome-python-applications) - 💿 Free software that works great, and also happens to be open-source Python.
+
+## video-generation 
+
+- [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) - Create and edit videos with AI agents. OpenMontage is an open-source video production system that turns plain-language prompts into complete videos, from scripting and animation to voiceovers, editing
 
 ## visualization 
 
